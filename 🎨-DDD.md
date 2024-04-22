@@ -8,5 +8,5 @@
 
 
 ### 3. 물리 모델링
-
+https://github.com/OmokNoonE/OnionHotSayYo-backend/tree/main/DB
 ![image](https://github.com/beyond-sw-camp/be04-4th-OmokNoonE-OnionHotSayYo/assets/118791747/b8d63a32-03ee-4967-9a29-f7b30ba3244e)
